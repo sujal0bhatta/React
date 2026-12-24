@@ -13,4 +13,5 @@ const useCurrencyInfo = (currency) => {
     return data;
 };
 
+// Custom hook to fetch currency information based on the selected currency. It uses the useState and useEffect hooks from React to manage state and side effects. The hook fetches data from an external API and returns the exchange rates for the specified currency.
 export default useCurrencyInfo;
