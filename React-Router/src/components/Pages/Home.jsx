@@ -1,9 +1,12 @@
 import React from 'react'
+import { useNavigate } from 'react-router-dom'
 
 const Home = () => {
+
+  const navigate = useNavigate()
   return (
-    <div>
-        <h1 className="text-3xl font-bold p-100">This is the Home page</h1>
+    <div className="flex flex-col p-7 justify-center items-center gap-4">
+       <button onClick={()=> navigate('/about')} className=" bg-blue-500 text-white cursor-pointer p-5 rounded">About</button>
     </div>
   )
 }

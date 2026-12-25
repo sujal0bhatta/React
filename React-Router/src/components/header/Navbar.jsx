@@ -6,7 +6,7 @@ const Navbar = () => {
     <div className="flex justify-center gap-4 bg-orange-200 p-4">
       <Link to="/">Home</Link>
       <Link to="/about">About</Link>
-      <Link to="/contact">Contact</Link>
+      <Link to="/dashboard">Dashboard</Link>
     </div>
   )
 }
