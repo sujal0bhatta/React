@@ -6,7 +6,11 @@ import Navbar from "./components/header/Navbar";
 // import Product from "./components/params/Product";
  import { Routes, Route } from "react-router-dom";
  import "./App.css";
-
+import Admin from "./components/Admin/Admin";
+import Orders from "./components/Admin/Orders";
+import Products from "./components/Admin/Products";
+import Users from "./components/Admin/Users";
+import AdminHome from "./components/Admin/AdminHome";
 function App() {
   return (
     /*
@@ -22,6 +26,15 @@ function App() {
       </Routes> 
     </>*/
     <>
+    
+    <Routes>
+      <Route path="/admin" element={<Admin />} >
+      <Route index element={<AdminHome />} />
+      <Route path="/admin/orders" element={<Orders />} />
+      <Route path="/admin/products" element={<Products />} />
+      <Route path="/admin/users" element={<Users />} />
+      </Route>
+    </Routes>
         </>
   );
 }
