@@ -11,6 +11,7 @@ import Orders from "./components/Admin/Orders";
 import Products from "./components/Admin/Products";
 import Users from "./components/Admin/Users";
 import AdminHome from "./components/Admin/AdminHome";
+import NotFound from "./components/Admin/NotFound";
 function App() {
   return (
     /*
@@ -28,12 +29,14 @@ function App() {
     <>
     
     <Routes>
-      <Route path="/admin" element={<Admin />} >
+      <Route path="/" element={<Admin />} >
       <Route index element={<AdminHome />} />
       <Route path="/admin/orders" element={<Orders />} />
       <Route path="/admin/products" element={<Products />} />
       <Route path="/admin/users" element={<Users />} />
+    
       </Route>
+        <Route path="*" element={<NotFound />} />
     </Routes>
         </>
   );
